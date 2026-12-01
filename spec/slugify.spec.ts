@@ -122,9 +122,7 @@ describe("slugify", () => {
     expect(slugify("قِراءَات")).toBe("qraat");
     expect(slugify("ﷺ")).toBe("sly-allh-lyh-wslm");
     expect(
-      slugify(
-        "قِفَا نَبْكِ مِنْ ذِكْرَىْ حَبِيبٍ وَمَنْزِلِ بِسِقْطِ اللِّوَى بَينَ الدَخُولِ فَحَومَلِ",
-      ),
+      slugify("قِفَا نَبْكِ مِنْ ذِكْرَىْ حَبِيبٍ وَمَنْزِلِ بِسِقْطِ اللِّوَى بَينَ الدَخُولِ فَحَومَلِ"),
     ).toBe("qfa-nbk-mn-dhkry-hbyb-wmnzl-bsqt-allwy-byn-aldkhwl-fhwml");
     expect(
       slugify(
